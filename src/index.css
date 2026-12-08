@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-bn: 'Hind Siliguri', 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-en: 'Plus Jakarta Sans', 'Hind Siliguri', system-ui, sans-serif;
+    --font-serif: 'Playfair Display', 'Hind Siliguri', Georgia, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --accent: #0f4c3a;
+    --accent-hover: #0b3b2d;
+  }
+
+  html[lang='bn'] body {
+    font-family: var(--font-bn);
+  }
+
+  html[lang='en'] body {
+    font-family: var(--font-en);
+  }
+
+  .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  html[lang='bn'] .font-editorial {
+    font-family: var(--font-bn);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  body.print-thermal {
+    width: 80mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}

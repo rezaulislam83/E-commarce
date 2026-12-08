@@ -1,0 +1,672 @@
+{
+  "admins": [],
+  "categories": [
+    {
+      "id": "cat-panjabi",
+      "slug": "panjabi",
+      "name": {
+        "bn": "পাঞ্জাবি",
+        "en": "Panjabi"
+      },
+      "description": {
+        "bn": "উৎসব ও নিত্যদিনের জন্য সূক্ষ্ম সুতি ও সিল্ক পাঞ্জাবি",
+        "en": "Tailored cotton and heritage silk Panjabis for festive and everyday wear"
+      },
+      "active": true,
+      "sortOrder": 1,
+      "createdAt": "2026-11-08T15:05:17.234Z"
+    },
+    {
+      "id": "cat-saree",
+      "slug": "saree",
+      "name": {
+        "bn": "জামদানি ও শাড়ি",
+        "en": "Jamdani & Saree"
+      },
+      "description": {
+        "bn": "নারায়ণগঞ্জ ও টাঙ্গাইলের তাঁতে বোনা খাঁটি জামদানি ও মসলিন শাড়ি",
+        "en": "Authentic handwoven Dhakai Jamdani and muslin sarees from master looms"
+      },
+      "active": true,
+      "sortOrder": 2,
+      "createdAt": "2026-11-09T15:05:17.234Z"
+    },
+    {
+      "id": "cat-salwar",
+      "slug": "salwar-kameez",
+      "name": {
+        "bn": "সালোয়ার কামিজ",
+        "en": "Salwar Kameez"
+      },
+      "description": {
+        "bn": "হ্যান্ড-ব্লক ও সূচিকর্ম করা আরামদায়ক থ্রি-পিস",
+        "en": "Hand-block printed cotton and embroidered three-piece sets"
+      },
+      "active": true,
+      "sortOrder": 3,
+      "createdAt": "2026-11-10T15:05:17.234Z"
+    },
+    {
+      "id": "cat-kurta",
+      "slug": "kurta-tops",
+      "name": {
+        "bn": "লিনেন কুর্তা",
+        "en": "Linen Kurta"
+      },
+      "description": {
+        "bn": "হালকা লিনেন ও খাদি কাপড়ের সমকালীন কুর্তা",
+        "en": "Breathable pure linen and khadi kurtas in modern cuts"
+      },
+      "active": true,
+      "sortOrder": 4,
+      "createdAt": "2026-11-11T15:05:17.234Z"
+    },
+    {
+      "id": "cat-outerwear",
+      "slug": "outerwear",
+      "name": {
+        "bn": "ওভারশার্ট ও জ্যাকেট",
+        "en": "Overshirts & Jackets"
+      },
+      "description": {
+        "bn": "হালকা শীত ও সন্ধ্যার জন্য স্ট্রাকচার্ড টুইল ওভারশার্ট",
+        "en": "Structured heavy cotton twill overshirts and urban outerwear"
+      },
+      "active": true,
+      "sortOrder": 5,
+      "createdAt": "2026-11-12T15:05:17.234Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "slug": "forest-emerald-cotton-panjabi",
+      "sku": "TG-PNJ-101",
+      "name": {
+        "bn": "ফরেস্ট এমেরাল্ড সুতি পাঞ্জাবি",
+        "en": "Forest Emerald Cotton Panjabi"
+      },
+      "description": {
+        "bn": "১০০% প্রিমিয়াম মিশরীয় সুতি কাপড়ে তৈরি গভীর সবুজ পাঞ্জাবি। কলার ও প্লেকেটে সূক্ষ্ম টোনাল এমব্রয়ডারি যা উৎসব ও আনুষ্ঠানিক পরিবেশে দারুণ মানায়।",
+        "en": "Tailored in 100% breathable long-staple cotton with tonal threadwork along the mandarin collar and concealed placket. Designed for Dhaka summers and festive evenings."
+      },
+      "categoryId": "cat-panjabi",
+      "price": 2850,
+      "discountPrice": 2450,
+      "variants": [
+        {
+          "id": "v-1-1",
+          "size": "M",
+          "color": "Emerald",
+          "colorHex": "#0F4C3A",
+          "stock": 12
+        },
+        {
+          "id": "v-1-2",
+          "size": "L",
+          "color": "Emerald",
+          "colorHex": "#0F4C3A",
+          "stock": 8
+        },
+        {
+          "id": "v-1-3",
+          "size": "XL",
+          "color": "Emerald",
+          "colorHex": "#0F4C3A",
+          "stock": 3
+        },
+        {
+          "id": "v-1-4",
+          "size": "L",
+          "color": "Ivory",
+          "colorHex": "#EAE6DF",
+          "stock": 6
+        }
+      ],
+      "images": [
+        {
+          "url": "/src/assets/images/product_emerald_panjabi_1796656430497.jpg",
+          "thumbUrl": "/src/assets/images/product_emerald_panjabi_1796656430497.jpg",
+          "alt": "Forest Emerald Cotton Panjabi"
+        },
+        {
+          "url": "/src/assets/images/hero_heritage_banner_1796656430116.jpg",
+          "thumbUrl": "/src/assets/images/hero_heritage_banner_1796656430116.jpg",
+          "alt": "Taatghor Studio Lookbook"
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "soldCount": 42,
+      "createdAt": "2026-11-23T15:05:17.234Z",
+      "updatedAt": "2026-12-07T15:05:17.234Z"
+    },
+    {
+      "id": "prod-2",
+      "slug": "heirloom-ivory-dhakai-jamdani",
+      "sku": "TG-JMD-204",
+      "name": {
+        "bn": "আইভরি গোল্ড ঢাকাই জামদানি শাড়ি",
+        "en": "Heirloom Ivory Dhakai Jamdani Saree"
+      },
+      "description": {
+        "bn": "নারায়ণগঞ্জের রূপগঞ্জ তাঁতে ৮৪ কাউন্ট হাফ-সিল্ক সুতায় বোনা হাতে কাজ করা জামদানি। পাড় ও আঁচলে ঐতিহ্যবাহী কলকা ও জ্যামিতিক নকশা।",
+        "en": "Handwoven on traditional pit looms in Rupganj using 84-count half-silk yarn. Features classic geometric kalka motifs in muted antique gold across the pallu and border."
+      },
+      "categoryId": "cat-saree",
+      "price": 8900,
+      "discountPrice": 7850,
+      "variants": [
+        {
+          "id": "v-2-1",
+          "size": "Free Size",
+          "color": "Ivory Gold",
+          "colorHex": "#E8DFCA",
+          "stock": 5
+        },
+        {
+          "id": "v-2-2",
+          "size": "Free Size",
+          "color": "Pearl Mist",
+          "colorHex": "#DDD8D0",
+          "stock": 2
+        }
+      ],
+      "images": [
+        {
+          "url": "/src/assets/images/product_jamdani_saree_1796656429828.jpg",
+          "thumbUrl": "/src/assets/images/product_jamdani_saree_1796656429828.jpg",
+          "alt": "Heirloom Ivory Dhakai Jamdani Saree"
+        },
+        {
+          "url": "/src/assets/images/hero_heritage_banner_1796656430116.jpg",
+          "thumbUrl": "/src/assets/images/hero_heritage_banner_1796656430116.jpg",
+          "alt": "Jamdani Saree Studio View"
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "soldCount": 28,
+      "createdAt": "2026-11-26T15:05:17.234Z",
+      "updatedAt": "2026-12-07T15:05:17.234Z"
+    },
+    {
+      "id": "prod-3",
+      "slug": "slate-blue-handloom-linen-kurta",
+      "sku": "TG-KRT-308",
+      "name": {
+        "bn": "স্লেট ব্লু হ্যান্ডলুম লিনেন কুর্তা",
+        "en": "Slate Blue Handloom Linen Kurta"
+      },
+      "description": {
+        "bn": "নরম ও হালকা খাঁটি লিনেন কাপড়ে তৈরি রিল্যাক্সড ফিট কুর্তা। হাতে তৈরি কাঠের বোতাম এবং দুই পাশে পকেট থাকায় প্রতিদিনের ব্যবহারে অত্যন্ত আরামদায়ক।",
+        "en": "Relaxed silhouette crafted from pure airy handloom linen with carved dark wood buttons and deep side pockets for effortless daily styling."
+      },
+      "categoryId": "cat-kurta",
+      "price": 2200,
+      "discountPrice": null,
+      "variants": [
+        {
+          "id": "v-3-1",
+          "size": "S",
+          "color": "Slate Blue",
+          "colorHex": "#5A7184",
+          "stock": 9
+        },
+        {
+          "id": "v-3-2",
+          "size": "M",
+          "color": "Slate Blue",
+          "colorHex": "#5A7184",
+          "stock": 14
+        },
+        {
+          "id": "v-3-3",
+          "size": "L",
+          "color": "Slate Blue",
+          "colorHex": "#5A7184",
+          "stock": 7
+        },
+        {
+          "id": "v-3-4",
+          "size": "XL",
+          "color": "Charcoal",
+          "colorHex": "#2F353B",
+          "stock": 4
+        }
+      ],
+      "images": [
+        {
+          "url": "/src/assets/images/product_linen_kurta_1796656429853.jpg",
+          "thumbUrl": "/src/assets/images/product_linen_kurta_1796656429853.jpg",
+          "alt": "Slate Blue Handloom Linen Kurta"
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "soldCount": 35,
+      "createdAt": "2026-11-29T15:05:17.234Z",
+      "updatedAt": "2026-12-07T15:05:17.234Z"
+    },
+    {
+      "id": "prod-4",
+      "slug": "sage-block-print-salwar-kameez",
+      "sku": "TG-SLW-412",
+      "name": {
+        "bn": "সেজ গ্রিন ব্লক-প্রিন্ট সালোয়ার কামিজ",
+        "en": "Sage Block-Print Cotton Salwar Kameez"
+      },
+      "description": {
+        "bn": "হাতে তৈরি কাঠের ব্লক প্রিন্টের নরম সুতি কামিজ, স্ট্রেট প্যান্ট ও ম্যাচিং মসলিন ওড়নার থ্রি-পিস সেট। গরম আবহাওয়ায় দিনভর আরাম দেবে।",
+        "en": "Three-piece cotton ensemble featuring artisanal wooden block prints, tailored straight trousers, and a featherlight matching muslin dupatta."
+      },
+      "categoryId": "cat-salwar",
+      "price": 3450,
+      "discountPrice": 2990,
+      "variants": [
+        {
+          "id": "v-4-1",
+          "size": "S",
+          "color": "Sage",
+          "colorHex": "#8E9E8B",
+          "stock": 10
+        },
+        {
+          "id": "v-4-2",
+          "size": "M",
+          "color": "Sage",
+          "colorHex": "#8E9E8B",
+          "stock": 11
+        },
+        {
+          "id": "v-4-3",
+          "size": "L",
+          "color": "Sage",
+          "colorHex": "#8E9E8B",
+          "stock": 3
+        },
+        {
+          "id": "v-4-4",
+          "size": "XL",
+          "color": "Sage",
+          "colorHex": "#8E9E8B",
+          "stock": 6
+        }
+      ],
+      "images": [
+        {
+          "url": "/src/assets/images/product_salwar_kameez_1796656429509.jpg",
+          "thumbUrl": "/src/assets/images/product_salwar_kameez_1796656429509.jpg",
+          "alt": "Sage Block-Print Cotton Salwar Kameez"
+        }
+      ],
+      "featured": true,
+      "active": true,
+      "soldCount": 31,
+      "createdAt": "2026-12-02T15:05:17.234Z",
+      "updatedAt": "2026-12-07T15:05:17.234Z"
+    },
+    {
+      "id": "prod-5",
+      "slug": "charcoal-indigo-twill-overshirt",
+      "sku": "TG-OVR-505",
+      "name": {
+        "bn": "চারকোল ইন্ডিগো টুইল ওভারশার্ট",
+        "en": "Charcoal Indigo Cotton Twill Overshirt"
+      },
+      "description": {
+        "bn": "৩২০ জিএসএম ভারী সুতি টুইল কাপড়ে স্ট্রাকচার্ড ওভারশার্ট জ্যাকেট। সামনে দুটি ফ্ল্যাপ পকেট এবং ম্যাট কোরোযো বোতাম।",
+        "en": "Structured 320 GSM heavyweight raw cotton twill overshirt finished with twin chest flap pockets and matte corozo buttons."
+      },
+      "categoryId": "cat-outerwear",
+      "price": 3600,
+      "discountPrice": 3150,
+      "variants": [
+        {
+          "id": "v-5-1",
+          "size": "M",
+          "color": "Charcoal",
+          "colorHex": "#2A2D34",
+          "stock": 7
+        },
+        {
+          "id": "v-5-2",
+          "size": "L",
+          "color": "Charcoal",
+          "colorHex": "#2A2D34",
+          "stock": 9
+        },
+        {
+          "id": "v-5-3",
+          "size": "XL",
+          "color": "Charcoal",
+          "colorHex": "#2A2D34",
+          "stock": 2
+        }
+      ],
+      "images": [
+        {
+          "url": "/src/assets/images/product_denim_overshirt_1796656437438.jpg",
+          "thumbUrl": "/src/assets/images/product_denim_overshirt_1796656437438.jpg",
+          "alt": "Charcoal Indigo Cotton Twill Overshirt"
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "soldCount": 19,
+      "createdAt": "2026-12-05T15:05:17.234Z",
+      "updatedAt": "2026-12-07T15:05:17.234Z"
+    },
+    {
+      "id": "prod-6",
+      "slug": "midnight-weave-festive-panjabi",
+      "sku": "TG-PNJ-118",
+      "name": {
+        "bn": "অরণ্য সুতি উৎসব পাঞ্জাবি (সীমিত সংস্করণ)",
+        "en": "Aranya Heritage Weave Panjabi"
+      },
+      "description": {
+        "bn": "টাঙ্গাইলের তাঁতে তৈরি টেক্সচার্ড সুতি পাঞ্জাবি। হালকা বুনন ও নিখুঁত স্লিম-রেগুলার কাটিং।",
+        "en": "Textured Tangail loom cotton Panjabi with clean regular-tailored drape and understated tonal collar detailing."
+      },
+      "categoryId": "cat-panjabi",
+      "price": 3200,
+      "discountPrice": null,
+      "variants": [
+        {
+          "id": "v-6-1",
+          "size": "M",
+          "color": "Forest",
+          "colorHex": "#124235",
+          "stock": 6
+        },
+        {
+          "id": "v-6-2",
+          "size": "L",
+          "color": "Forest",
+          "colorHex": "#124235",
+          "stock": 4
+        },
+        {
+          "id": "v-6-3",
+          "size": "XL",
+          "color": "Forest",
+          "colorHex": "#124235",
+          "stock": 5
+        }
+      ],
+      "images": [
+        {
+          "url": "/src/assets/images/product_emerald_panjabi_1796656430497.jpg",
+          "thumbUrl": "/src/assets/images/product_emerald_panjabi_1796656430497.jpg",
+          "alt": "Aranya Heritage Weave Panjabi"
+        }
+      ],
+      "featured": false,
+      "active": true,
+      "soldCount": 14,
+      "createdAt": "2026-12-06T15:05:17.234Z",
+      "updatedAt": "2026-12-07T15:05:17.234Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1001",
+      "orderNumber": "TG-2026-1001",
+      "customerName": "নুসরাত জাহান",
+      "phone": "01711000111",
+      "address": "রোড ১২, বাড়ি ৩৪, ধানমন্ডি",
+      "district": "Dhaka",
+      "deliveryZone": "inside_dhaka",
+      "note": "বিকাল ৪টার পর ডেলিভারি দিলে ভালো হয়",
+      "paymentMethod": "bKash",
+      "transactionId": "BKS9823412A",
+      "senderNumber": "01711000111",
+      "items": [
+        {
+          "productId": "prod-2",
+          "productSlug": "heirloom-ivory-dhakai-jamdani",
+          "sku": "TG-JMD-204",
+          "name": {
+            "bn": "আইভরি গোল্ড ঢাকাই জামদানি শাড়ি",
+            "en": "Heirloom Ivory Dhakai Jamdani Saree"
+          },
+          "image": "/src/assets/images/product_jamdani_saree_1796656429828.jpg",
+          "size": "Free Size",
+          "color": "Ivory Gold",
+          "unitPrice": 7850,
+          "quantity": 1,
+          "lineTotal": 7850
+        }
+      ],
+      "subtotal": 7850,
+      "discountAmount": 785,
+      "couponCode": "EID10",
+      "deliveryCharge": 0,
+      "total": 7065,
+      "status": "Delivered",
+      "stockDeducted": true,
+      "rejectReason": "",
+      "adminNote": "বিকাশ পেমেন্ট যাচাই সম্পন্ন",
+      "lang": "bn",
+      "createdAt": "2026-12-02T15:05:17.234Z",
+      "updatedAt": "2026-12-04T15:05:17.234Z"
+    },
+    {
+      "id": "ord-1002",
+      "orderNumber": "TG-2026-1002",
+      "customerName": "তানভীর আহমেদ",
+      "phone": "01812223344",
+      "address": "হাউস ১৮, সেক্টর ৭, উত্তরা",
+      "district": "Dhaka",
+      "deliveryZone": "inside_dhaka",
+      "note": "",
+      "paymentMethod": "COD",
+      "transactionId": "",
+      "senderNumber": "",
+      "items": [
+        {
+          "productId": "prod-1",
+          "productSlug": "forest-emerald-cotton-panjabi",
+          "sku": "TG-PNJ-101",
+          "name": {
+            "bn": "ফরেস্ট এমেরাল্ড সুতি পাঞ্জাবি",
+            "en": "Forest Emerald Cotton Panjabi"
+          },
+          "image": "/src/assets/images/product_emerald_panjabi_1796656430497.jpg",
+          "size": "L",
+          "color": "Emerald",
+          "unitPrice": 2450,
+          "quantity": 2,
+          "lineTotal": 4900
+        }
+      ],
+      "subtotal": 4900,
+      "discountAmount": 0,
+      "couponCode": null,
+      "deliveryCharge": 70,
+      "total": 4970,
+      "status": "Shipped",
+      "stockDeducted": true,
+      "rejectReason": "",
+      "adminNote": "Steadfast কুরিয়ারে পাঠানো হয়েছে",
+      "lang": "bn",
+      "createdAt": "2026-12-05T15:05:17.234Z",
+      "updatedAt": "2026-12-07T15:05:17.234Z"
+    },
+    {
+      "id": "ord-1003",
+      "orderNumber": "TG-2026-1003",
+      "customerName": "Farhana Rahman",
+      "phone": "01915556677",
+      "address": "House 7, Agrabad Access Road",
+      "district": "Chattogram",
+      "deliveryZone": "outside_dhaka",
+      "note": "Call before arrival",
+      "paymentMethod": "Nagad",
+      "transactionId": "NGD7741290C",
+      "senderNumber": "01915556677",
+      "items": [
+        {
+          "productId": "prod-4",
+          "productSlug": "sage-block-print-salwar-kameez",
+          "sku": "TG-SLW-412",
+          "name": {
+            "bn": "সেজ গ্রিন ব্লক-প্রিন্ট সালোয়ার কামিজ",
+            "en": "Sage Block-Print Cotton Salwar Kameez"
+          },
+          "image": "/src/assets/images/product_salwar_kameez_1796656429509.jpg",
+          "size": "M",
+          "color": "Sage",
+          "unitPrice": 2990,
+          "quantity": 1,
+          "lineTotal": 2990
+        }
+      ],
+      "subtotal": 2990,
+      "discountAmount": 0,
+      "couponCode": null,
+      "deliveryCharge": 130,
+      "total": 3120,
+      "status": "Pending",
+      "stockDeducted": false,
+      "rejectReason": "",
+      "adminNote": "",
+      "lang": "en",
+      "createdAt": "2026-12-08T15:05:17.234Z",
+      "updatedAt": "2026-12-08T15:05:17.234Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn-1",
+      "code": "EID10",
+      "type": "percentage",
+      "value": 10,
+      "minOrderAmount": 1500,
+      "usageLimit": 200,
+      "usedCount": 12,
+      "expiresAt": "2028-12-31T23:59:59.000Z",
+      "active": true,
+      "createdAt": "2026-11-18T15:05:17.234Z"
+    },
+    {
+      "id": "cpn-2",
+      "code": "DHAKA200",
+      "type": "fixed",
+      "value": 200,
+      "minOrderAmount": 2500,
+      "usageLimit": 100,
+      "usedCount": 4,
+      "expiresAt": "2028-12-31T23:59:59.000Z",
+      "active": true,
+      "createdAt": "2026-11-28T15:05:17.234Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "prod-2",
+      "orderNumber": "TG-2026-1001",
+      "phone": "01711000111",
+      "customerName": "নুসরাত জাহান",
+      "rating": 5,
+      "comment": "জামদানির বুনন ও রঙ ছবির চেয়েও সুন্দর। সময়ের আগেই ডেলিভারি পেয়েছি।",
+      "approved": true,
+      "createdAt": "2026-12-05T15:05:17.234Z"
+    },
+    {
+      "id": "rev-2",
+      "productId": "prod-1",
+      "orderNumber": "TG-2026-1002",
+      "phone": "01812223344",
+      "customerName": "তানভীর আহমেদ",
+      "rating": 5,
+      "comment": "কাপড় খুব আরামদায়ক এবং ফিটিং একদম নিখুঁত।",
+      "approved": true,
+      "createdAt": "2026-12-06T15:05:17.234Z"
+    }
+  ],
+  "banners": [
+    {
+      "id": "ban-1",
+      "title": {
+        "bn": "ঢাকাই তাঁত ও আধুনিক কাটিংয়ের নতুন সংগ্রহ",
+        "en": "Dhaka Handloom Meets Contemporary Tailoring"
+      },
+      "subtitle": {
+        "bn": "নারায়ণগঞ্জের জামদানি, প্রাকৃতিক সুতির পাঞ্জাবি ও হ্যান্ড-ব্লক কামিজ—সরাসরি স্টুডিও থেকে আপনার ঠিকানায়।",
+        "en": "Small-batch Dhakai Jamdani, breathable cotton Panjabis, and hand-block linens delivered nationwide."
+      },
+      "ctaText": {
+        "bn": "কালেকশন দেখুন",
+        "en": "Explore Collection"
+      },
+      "link": "/products",
+      "image": "/src/assets/images/hero_heritage_banner_1796656430116.jpg",
+      "active": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "ban-2",
+      "title": {
+        "bn": "উৎসবের প্রিয় এমেরাল্ড সুতি পাঞ্জাবি",
+        "en": "Signature Emerald Cotton Panjabi Edit"
+      },
+      "subtitle": {
+        "bn": "EID10 কুপনে সব অর্ডারে ১০% ছাড় এবং ৫,০০০ টাকার বেশি অর্ডারে সারা দেশে ফ্রি ডেলিভারি।",
+        "en": "Enjoy 10% off with code EID10 and complimentary delivery across Bangladesh above ৳ 5,000."
+      },
+      "ctaText": {
+        "bn": "পাঞ্জাবি দেখুন",
+        "en": "Shop Panjabi"
+      },
+      "link": "/products?category=panjabi",
+      "image": "/src/assets/images/product_emerald_panjabi_1796656430497.jpg",
+      "active": true,
+      "sortOrder": 2
+    }
+  ],
+  "settings": {
+    "shopName": {
+      "bn": "তাঁতঘর",
+      "en": "Taatghor"
+    },
+    "tagline": {
+      "bn": "ঢাকার ঐতিহ্য ও সমকালীন পোশাকের অনলাইন হাউস",
+      "en": "Contemporary Dhaka Handloom & Tailored Apparel House"
+    },
+    "logoText": {
+      "bn": "তাঁতঘর",
+      "en": "Taatghor"
+    },
+    "phone": "+880 1711-000888",
+    "email": "hello@taatghor.com.bd",
+    "address": {
+      "bn": "বাড়ি ২২, রোড ১১, বনানী, ঢাকা ১২১৩, বাংলাদেশ",
+      "en": "House 22, Road 11, Banani, Dhaka 1213, Bangladesh"
+    },
+    "bkashNumber": "01711-000888",
+    "nagadNumber": "01811-000888",
+    "deliveryInsideDhaka": 70,
+    "deliveryOutsideDhaka": 130,
+    "freeDeliveryThreshold": 5000,
+    "whatsappNumber": "8801711000888",
+    "messengerUrl": "https://m.me/taatghorbd",
+    "facebookUrl": "https://facebook.com/taatghorbd",
+    "instagramUrl": "https://instagram.com/taatghorbd",
+    "defaultLang": "bn"
+  },
+  "activityLogs": [
+    {
+      "id": "log-1",
+      "actor": "system",
+      "action": "SEED_STORE",
+      "entityType": "System",
+      "entityId": "init",
+      "details": "Initial bilingual catalog, banners, and coupons initialized",
+      "createdAt": "2026-12-02T15:05:17.234Z"
+    }
+  ],
+  "contactMessages": []
+}

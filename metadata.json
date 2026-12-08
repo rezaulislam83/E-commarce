@@ -1,0 +1,6 @@
+{
+  "name": "তাঁতঘর — Taatghor",
+  "description": "দ্বিভাষিক (বাংলা ও English) বাংলাদেশি আধুনিক ও ঐতিহ্যবাহী পোশাকের পূর্ণাঙ্গ ই-কমার্স ওয়েবসাইট ও অ্যাডমিন প্যানেল।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
